@@ -3,7 +3,7 @@
 <p align="center">
   <strong>⭐ The fastest repo in history to surpass 50K stars, reaching the milestone in just 2 hours after publication ⭐</strong>
 </p>
-
+please check my repo and give star= dk5847001-stack
 <p align="center">
   <a href="https://star-history.com/#instructkr/claw-code&Date">
     <picture>
